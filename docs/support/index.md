@@ -146,7 +146,7 @@ no aiming.
 
 ### Which languages does it support?
 
-English.
+32 languages, including English. Choose yours under **Settings → Language** in the app.
 
 ## Your data
 
